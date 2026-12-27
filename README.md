@@ -11,6 +11,10 @@ SQL-based fintech database project built in **SQLPhone** to manage customer reco
 - `sql/02_seed_data.sql` – Sample records for testing
 - `sql/03_audit_queries.sql` – Reporting and investigation queries
 - `screenshots/` – SQLPhone schema, table value, and query output screenshots
+- `Fintech_Project_Overview_Fixed.pdf` – Cleaned and aligned project report, corrected SQL scripts, and audit summary
+
+## Documentation
+- **[Fintech_Project_Overview_Fixed.pdf](Fintech_Project_Overview_Fixed.pdf)** – Full project overview with fixed `transactions` schema, verified row counts (4 users, 8 customers, 8 accounts, 10 transactions, 8 access logs), and corrected conclusion.
 
 ## Schema & Table Screenshots
 - ![Create users table](screenshots/create%20table%20users.png)
